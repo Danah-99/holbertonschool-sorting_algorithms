@@ -40,7 +40,7 @@ static int lomuto_partition(int *array, size_t size, int low, int high)
 				swap_ints(array, size, i, j);
 		}
 	}
-	if (i + 1 != high)
+	if (array[i + 1] > pivot)
 		swap_ints(array, size, i + 1, high);
 	return (i + 1);
 }
